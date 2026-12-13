@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-09-29T16:30:00Z",
+  "updatedAt": "2026-12-13T00:59:00Z",
   "min_supported_app_versions": {
-    "android": "2.0.2",
-    "ios": "2.0.2",
+    "android": "3.0.0",
+    "ios": "3.0.0",
     "production": {
-      "android": "2.0.2",
-      "ios": "2.0.2"
+      "android": "3.0.0",
+      "ios": "3.0.0"
     },
     "beta": {
       "android": "1.6.0",
